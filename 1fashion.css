@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  min-height: 100vh;
+}
+
+/* 🌐 Navbar */
+.navbar {
+  width: 100%;
+  background: #d5d7e2;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+}
+
+.site-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.nav-right a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+}
+
+.nav-right a:hover {
+  text-decoration: underline;
+}
+
+/* Main container */
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 400px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  margin: 100px auto 30px; /* Push down below navbar */
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-box {
+  text-align: left;
+}
+
+.form-box h2 {
+  margin-bottom: 15px;
+  color: #444;
+  text-align: center;
+}
+
+.form-box h3 {
+  margin: 15px 0 10px;
+  color: #222;
+  font-size: 16px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+textarea {
+  resize: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #4facfe;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00c6ff;
+}
+
+.switch {
+  margin-top: 10px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.switch a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.switch a:hover {
+  text-decoration: underline;
+}
+
+.hidden {
+  display: none;
+}
+
+/* ================== */
+/* Dashboard Styling  */
+/* ================== */
+#dashboard-page {
+  text-align: center;
+}
+
+#dashboard-page h1 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+#dashboard-page p {
+  margin-bottom: 20px;
+  font-size: 15px;
+  color: #555;
+}
+
+#qrcode {
+  margin: 20px auto;
+}
+
+#dashboard-page button {
+  margin-top: 20px;
+  width: auto;
+  padding: 10px 20px;
+  background: #f44336; /* red for logout */
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#dashboard-page button:hover {
+  background: #d32f2f;
+}

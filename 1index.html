@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopkeeper Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 🌐 Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="https://cdn-icons-png.flaticon.com/512/1041/1041883.png" alt="logo" class="logo">
+      <span class="site-name">Virtual Token & Slot Booking Platform</span>
+    </div>
+    <div class="nav-right">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- Login Page -->
+    <div class="form-box" id="login-page">
+      <h1>Organizer Dashboard</h1>
+      <h2>Login</h2>
+      <form>
+        <label for="login-email">Email / Username</label>
+        <input type="email" id="login-email" placeholder="Enter your email / username" required>
+
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" placeholder="Enter your password" required>
+
+        <button type="submit">Login</button>
+        <p class="switch">Don’t have an account? <a href="#signup" onclick="showSignup()">Create one</a></p>
+      </form>
+    </div>
+
+    <!-- Signup Page -->
+    <div class="form-box hidden" id="signup-page">
+      <h1>Create Account</h1>
+      <form>
+        <!-- 🧑‍💼 Shopkeeper Details -->
+        <h3>Shopkeeper Details</h3>
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Your full name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Your email" required>
+
+        <label for="phone">Mobile Number</label>
+        <input type="tel" id="phone" placeholder="Your mobile number" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password" required>
+
+        <label for="confirm-password">Confirm Password</label>
+        <input type="password" id="confirm-password" placeholder="Re-enter password" required>
+
+        <!-- 🏪 Business Details -->
+        <h3>Business Details</h3>
+
+        <label for="shop">Shop / Organization Name</label>
+        <input type="text" id="shop" placeholder="Business name" required>
+
+        <label for="type">Business Type</label>
+        <select id="type" required>
+          <option value="">-- Select --</option>
+          <option value="shop">Shop</option>
+          <option value="clinic">Clinic</option>
+          <option value="bank">Bank</option>
+          <option value="event">Event</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="address">Address</label>
+        <textarea id="address" placeholder="Business address" required></textarea>
+
+        <label for="city">City</label>
+        <input type="text" id="city" placeholder="Enter city" required>
+
+        <label for="pincode">Pincode</label>
+        <input type="text" id="pincode" placeholder="Enter pincode" required>
+
+        <label for="hours">Working Hours</label>
+        <input type="text" id="hours" placeholder="e.g. 9:00 AM - 8:00 PM" required>
+
+        <label for="slot">Average Slot Duration</label>
+        <input type="text" id="slot" placeholder="e.g. 15 minutes" required>
+
+        <label>
+          <input type="checkbox" required> I agree to the Terms & Conditions
+        </label>
+
+        <button type="submit">Create Account</button>
+        <p class="switch">Already have an account? <a href="#login" onclick="showLogin()">Login here</a></p>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function showSignup() {
+      document.getElementById("login-page").classList.add("hidden");
+      document.getElementById("signup-page").classList.remove("hidden");
+    }
+    function showLogin() {
+      document.getElementById("signup-page").classList.add("hidden");
+      document.getElementById("login-page").classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
